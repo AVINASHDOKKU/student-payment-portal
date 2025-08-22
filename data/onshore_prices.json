@@ -1,0 +1,18 @@
+[
+  {
+    "course_name": "Certificate III in Commercial Cookery",
+    "code": "SIT30821",
+    "duration": "52 weeks",
+    "tuition_fee": 8000,
+    "material_fee": 2000,
+    "total_fee": 10000
+  },
+  {
+    "course_name": "Diploma of Business",
+    "code": "BSB50120",
+    "duration": "52 weeks",
+    "tuition_fee": 5500,
+    "material_fee": 1000,
+    "total_fee": 6500
+  }
+]

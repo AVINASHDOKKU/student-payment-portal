@@ -1,0 +1,18 @@
+[
+  {
+    "course_name": "Certificate IV in Business",
+    "code": "BSB40120",
+    "duration": "52 weeks",
+    "tuition_fee": 4000,
+    "material_fee": 1000,
+    "total_fee": 5000
+  },
+  {
+    "course_name": "Graduate Diploma of Management (Learning)",
+    "code": "BSB80120",
+    "duration": "78 weeks",
+    "tuition_fee": 8000,
+    "material_fee": 1000,
+    "total_fee": 9000
+  }
+]
